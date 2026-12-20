@@ -1,0 +1,57 @@
+{
+  "bank_sampah": [
+    {
+      "nama": "Bank Sampah Malang (BSM) Induk",
+      "kecamatan": "Sukun",
+      "alamat": "Jl. S. Supriadi No. 38A, Sukun, Kota Malang",
+      "jam_operasional": "Senin - Sabtu, 08.00 - 15.00 WIB",
+      "menerima": ["plastik_pet", "kardus", "kertas", "kaleng", "jelantah"]
+    },
+    {
+      "nama": "Bank Sampah Hijau Lestari",
+      "kecamatan": "Lowokwaru",
+      "alamat": "Jl. Soekarno Hatta Indah No. 12, Lowokwaru, Kota Malang",
+      "jam_operasional": "Selasa, Kamis, Sabtu, 08.30 - 13.00 WIB",
+      "menerima": ["plastik_pet", "kardus", "kertas", "kaca"]
+    },
+    {
+      "nama": "Bank Sampah Berkah Mandiri",
+      "kecamatan": "Klojen",
+      "alamat": "Jl. Brigjen Slamet Riadi No. 45, Klojen, Kota Malang",
+      "jam_operasional": "Senin - Jumat, 09.00 - 14.00 WIB",
+      "menerima": ["plastik_pet", "kardus", "kaleng", "jelantah"]
+    },
+    {
+      "nama": "TPS 3R Mulyoagung Bersatu",
+      "kecamatan": "Dau",
+      "alamat": "Jl. Raya Mulyoagung No. 88, Dau, Kab. Malang",
+      "jam_operasional": "Setiap hari, 07.00 - 15.00 WIB",
+      "menerima": ["organik", "plastik_pet", "kardus", "kertas", "kaleng"]
+    }
+  ],
+  "jadwal_angkut": {
+    "lowokwaru": {
+      "organik": "Senin, Rabu, Jumat (06.00 - 09.00 WIB)",
+      "anorganik": "Selasa & Sabtu (07.00 - 10.00 WIB)",
+      "residu": "Kamis (06.00 - 09.00 WIB)"
+    },
+    "sukun": {
+      "organik": "Senin, Kamis (06.00 - 09.00 WIB)",
+      "anorganik": "Rabu & Sabtu (07.00 - 10.00 WIB)",
+      "residu": "Jumat (06.00 - 09.00 WIB)"
+    },
+    "klojen": {
+      "organik": "Setiap hari (05.30 - 08.00 WIB)",
+      "anorganik": "Selasa & Jumat (08.00 - 11.00 WIB)",
+      "residu": "Minggu (06.00 - 09.00 WIB)"
+    }
+  },
+  "harga_estimasi_per_kg": {
+    "plastik_pet": { "nama": "Botol Plastik PET Bersih", "harga_rp": 3500, "poin": 35 },
+    "kardus": { "nama": "Kardus Kering", "harga_rp": 2200, "poin": 22 },
+    "kertas": { "nama": "Kertas HVS / Koran", "harga_rp": 2500, "poin": 25 },
+    "kaleng": { "nama": "Kaleng Aluminium", "harga_rp": 14000, "poin": 140 },
+    "kaca": { "nama": "Botol Kaca Utuh", "harga_rp": 1000, "poin": 10 },
+    "jelantah": { "nama": "Minyak Jelantah", "harga_rp": 6000, "poin": 60 }
+  }
+}
